@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T17:19:58.539Z",
+  "generatedAt": "2026-11-29T16:02:37.335Z",
   "bySlot": {
     "link:primal:image": {
       "resolvedPath": "cache/content-images/433895ee9e31178b956d5a5ff8c19006fa6227ec7569373f15d66df759a116d5.jpg",
@@ -98,22 +98,22 @@
       "bytes": 387224
     },
     "link:cluborange-referral:image": {
-      "resolvedPath": "cache/content-images/7640f8377fae35362016b75a0ae9522a370f8d540dc6f20d0fa7719f2f81c43c.jpg",
-      "updatedAt": "2026-11-09T17:14:35.167Z",
+      "resolvedPath": "cache/content-images/014f27fc1b88f4bd8532e28e56195a9ec02e2024741ddfd041debdfabfca576c.jpg",
+      "updatedAt": "2026-11-29T16:02:34.198Z",
       "contentType": "image/jpeg",
-      "bytes": 220796
+      "bytes": 193123
     },
     "link:cluborange-referral:ogImage": {
-      "resolvedPath": "cache/content-images/7640f8377fae35362016b75a0ae9522a370f8d540dc6f20d0fa7719f2f81c43c.jpg",
-      "updatedAt": "2026-11-09T17:14:35.397Z",
+      "resolvedPath": "cache/content-images/014f27fc1b88f4bd8532e28e56195a9ec02e2024741ddfd041debdfabfca576c.jpg",
+      "updatedAt": "2026-11-29T16:02:34.278Z",
       "contentType": "image/jpeg",
-      "bytes": 220796
+      "bytes": 193123
     },
     "link:cluborange-referral:twitterImage": {
-      "resolvedPath": "cache/content-images/7640f8377fae35362016b75a0ae9522a370f8d540dc6f20d0fa7719f2f81c43c.jpg",
-      "updatedAt": "2026-11-09T17:14:35.534Z",
+      "resolvedPath": "cache/content-images/014f27fc1b88f4bd8532e28e56195a9ec02e2024741ddfd041debdfabfca576c.jpg",
+      "updatedAt": "2026-11-29T16:02:34.354Z",
       "contentType": "image/jpeg",
-      "bytes": 220796
+      "bytes": 193123
     },
     "link:youtube:image": {
       "resolvedPath": "cache/content-images/4e930890137e6869e827c3127e517d89c5af3b387607aa3596a9dde312837ed9.jpg",
@@ -188,10 +188,10 @@
       "bytes": 27103
     },
     "link:substack:image": {
-      "resolvedPath": "cache/content-images/d36b47aee76aef70aa80138a1e89214d8c516f0cea24fe3bb53aaeb3838877f8.jpg",
-      "updatedAt": "2026-11-16T16:53:05.745Z",
+      "resolvedPath": "cache/content-images/aadcc03252995fce655d7c958a9c5c9458b2db9ff4147f1495edd16b5161d45a.jpg",
+      "updatedAt": "2026-11-29T16:02:35.967Z",
       "contentType": "image/jpeg",
-      "bytes": 179179
+      "bytes": 178964
     },
     "link:substack:profileImage": {
       "resolvedPath": "cache/content-images/507a2bdb6baf0c2930e28c0f5a30f7c7b7f88ccbe6aef3975d7aa26a7ccb9e57.jpg",
@@ -200,16 +200,16 @@
       "bytes": 136060
     },
     "link:substack:ogImage": {
-      "resolvedPath": "cache/content-images/d36b47aee76aef70aa80138a1e89214d8c516f0cea24fe3bb53aaeb3838877f8.jpg",
-      "updatedAt": "2026-11-16T16:53:07.065Z",
+      "resolvedPath": "cache/content-images/aadcc03252995fce655d7c958a9c5c9458b2db9ff4147f1495edd16b5161d45a.jpg",
+      "updatedAt": "2026-11-29T16:02:37.306Z",
       "contentType": "image/jpeg",
-      "bytes": 179179
+      "bytes": 178964
     },
     "link:substack:twitterImage": {
-      "resolvedPath": "cache/content-images/d36b47aee76aef70aa80138a1e89214d8c516f0cea24fe3bb53aaeb3838877f8.jpg",
-      "updatedAt": "2026-11-16T16:53:07.073Z",
+      "resolvedPath": "cache/content-images/aadcc03252995fce655d7c958a9c5c9458b2db9ff4147f1495edd16b5161d45a.jpg",
+      "updatedAt": "2026-11-29T16:02:37.327Z",
       "contentType": "image/jpeg",
-      "bytes": 179179
+      "bytes": 178964
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:04:01.179Z",
+  "generatedAt": "2026-11-29T16:02:26.531Z",
   "links": {
     "primal": {
       "metadata": {
@@ -48,11 +48,11 @@
         "sourceLabel": "x.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-11-28T15:53:52.327Z",
+        "enrichedAt": "2026-11-29T15:56:49.883Z",
         "profileDescription": "We the people demand justice for the victims. Otherwise, our politicians no longer represent us. Therefore, no taxation without representation.",
         "profileImage": "https://unavatar.io/x/pryszkie",
-        "followersCount": 1362,
-        "followersCountRaw": "1,362 Followers",
+        "followersCount": 1357,
+        "followersCountRaw": "1,357 Followers",
         "followingCount": 853,
         "followingCountRaw": "853 Following"
       }
@@ -60,13 +60,14 @@
     "linkedin": {
       "metadata": {
         "title": "Peter Ryszkiewicz | LinkedIn",
-        "description": "Software Engineer",
+        "description": "Talented software engineer, excited to work on new and challenging problems. · Experience: Venmo · Education: Illinois Institute of Technology · Location: Chicago · 215 connections on LinkedIn. View Peter Ryszkiewicz’s profile on LinkedIn, a professional community of 1 billion members.",
         "image": "cache/rich-authenticated/5bcebfa287d18d2319b5ccd869ee8eee18ae3a711ac0343bd32fb196a64e859b.jpg",
         "handle": "peter-ryszkiewicz",
         "sourceLabel": "linkedin.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "authenticated_cache",
-        "enrichedAt": "2026-11-28T15:53:31.973Z",
+        "enrichedAt": "2026-11-29T15:56:26.432Z",
+        "profileDescription": "Software Engineer",
         "profileImage": "cache/rich-authenticated/5bcebfa287d18d2319b5ccd869ee8eee18ae3a711ac0343bd32fb196a64e859b.jpg"
       }
     },
@@ -113,14 +114,14 @@
     "cluborange-referral": {
       "metadata": {
         "title": "Join Club Orange — Connect with 20K+ Bitcoiners",
-        "description": "Join 20K+ Bitcoiners in 71 countries. Get a Club Orange membership starting at $29.99/year, or pay in sats for 21% off. Find local meetups, events, merchants, and friends.",
+        "description": "Join 20K+ Bitcoiners in 71 countries. Every membership is 50% off until Monday, Nov 30. Find local meetups, events and merchants.",
         "image": "https://cluborange.org/images/og/bitcoin-social-layer.jpg",
         "ogImage": "https://cluborange.org/images/og/bitcoin-social-layer.jpg",
         "twitterImage": "https://cluborange.org/images/og/bitcoin-social-layer.jpg",
         "sourceLabel": "signup.cluborange.org",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-11-13T14:59:29.162Z"
+        "enrichedAt": "2026-11-29T15:56:26.432Z"
       },
       "referral": {
         "catalogRef": {
@@ -131,13 +132,11 @@
         "kind": "referral",
         "ownerBenefit": "Supports the project",
         "offerSummary": "Join Club Orange — Connect with 20K+ Bitcoiners",
-        "termsSummary": "Get a Club Orange membership starting at $29.99/year, or pay in sats for 21% off.",
+        "termsSummary": "See the current Club Orange signup page for the latest referral terms and eligibility details.",
         "termsUrl": "https://www.cluborange.org/signup?referral=pryszkie",
-        "visitorBenefit": "Get a Club Orange membership starting at $29.99/year, or pay in sats for 21% off.",
         "originalUrl": "https://signup.cluborange.org/co/pryszkie",
         "resolvedUrl": "https://www.cluborange.org/signup?referral=pryszkie",
         "strategyId": "cluborange-referral-signup",
-        "termsSourceUrl": "https://www.cluborange.org/signup?referral=pryszkie",
         "catalog": {
           "source": "explicit",
           "familyId": "club-orange",
@@ -151,10 +150,9 @@
         },
         "provenance": {
           "kind": "catalog",
-          "visitorBenefit": "generated",
           "ownerBenefit": "manual",
           "offerSummary": "generated",
-          "termsSummary": "generated",
+          "termsSummary": "catalog",
           "termsUrl": "manual"
         },
         "completeness": "full"
@@ -245,11 +243,9 @@
         "handle": "peterryszkiewicz",
         "sourceLabel": "peter.ryszkiewicz.us",
         "enrichmentStatus": "fetched",
-        "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-03-08T20:34:49.144Z",
-        "profileImage": "https://substackcdn.com/image/fetch/$s_!FIuC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45fa5d36-9a9d-489d-9d0b-63ed77ec6f3a_1365x1365.jpeg",
-        "subscribersCount": 14,
-        "subscribersCountRaw": "14 subscribers"
+        "enrichmentReason": "metadata_complete",
+        "enrichedAt": "2026-11-29T15:56:26.432Z",
+        "profileImage": "https://substackcdn.com/image/fetch/$s_!FIuC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45fa5d36-9a9d-489d-9d0b-63ed77ec6f3a_1365x1365.jpeg"
       }
     },
     "lemonade-referral": {
