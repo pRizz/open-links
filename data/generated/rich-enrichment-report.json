@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:02:26.531Z",
+  "generatedAt": "2026-11-30T20:00:52.732Z",
   "strict": true,
   "summary": {
     "total": 15,
@@ -15,7 +15,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 237.737829,
+      "durationMs": 338.768062,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -29,7 +29,7 @@
         "sourceLabel": "primal.net",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-11-29T16:02:26.531Z",
+        "enrichedAt": "2026-11-30T20:00:52.732Z",
         "profileImage": "https://primal.net/media-cache?u=https%3A%2F%2Fr2.primal.net%2Fcache%2Fe%2F83%2Fb2%2Fe83b2b9f3de47e969ff7ef97b9ddfffb1673671ba25f5ca83421b73ffd0f9ec9.jpg",
         "followersCount": 27,
         "followersCountRaw": "27 followers",
@@ -45,7 +45,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 474.53205500000007,
+      "durationMs": 613.188089,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully. Stable public-cache persistence was skipped for this run, so generated output uses the freshly fetched metadata while the tracked cache manifest stays unchanged.",
       "remediation": "Run `bun run enrich:rich:strict:write-cache` to persist the updated public cache entry.",
@@ -59,7 +59,7 @@
         "sourceLabel": "github.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-11-29T16:02:26.531Z",
+        "enrichedAt": "2026-11-30T20:00:52.732Z",
         "profileImage": "https://avatars.githubusercontent.com/u/3519085?v=4?s=400",
         "followersCount": 107,
         "followersCountRaw": "107 followers",
@@ -86,13 +86,13 @@
         "sourceLabel": "x.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-11-29T15:56:49.883Z",
+        "enrichedAt": "2026-11-30T19:50:51.788Z",
         "profileDescription": "We the people demand justice for the victims. Otherwise, our politicians no longer represent us. Therefore, no taxation without representation.",
         "profileImage": "https://unavatar.io/x/pryszkie",
         "followersCount": 1357,
         "followersCountRaw": "1,357 Followers",
-        "followingCount": 853,
-        "followingCountRaw": "853 Following"
+        "followingCount": 855,
+        "followingCountRaw": "855 Following"
       },
       "blocking": false,
       "cacheKey": "x",
@@ -110,14 +110,13 @@
       "remediation": "Refresh cache with `npm run setup:rich-auth` (or `npm run auth:rich:sync -- --only-link linkedin`).",
       "metadata": {
         "title": "Peter Ryszkiewicz | LinkedIn",
-        "description": "Talented software engineer, excited to work on new and challenging problems. · Experience: Venmo · Education: Illinois Institute of Technology · Location: Chicago · 215 connections on LinkedIn. View Peter Ryszkiewicz’s profile on LinkedIn, a professional community of 1 billion members.",
+        "description": "Software Engineer",
         "image": "cache/rich-authenticated/5bcebfa287d18d2319b5ccd869ee8eee18ae3a711ac0343bd32fb196a64e859b.jpg",
         "handle": "peter-ryszkiewicz",
         "sourceLabel": "linkedin.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "authenticated_cache",
-        "enrichedAt": "2026-11-29T16:02:26.531Z",
-        "profileDescription": "Software Engineer",
+        "enrichedAt": "2026-11-30T20:00:52.732Z",
         "profileImage": "cache/rich-authenticated/5bcebfa287d18d2319b5ccd869ee8eee18ae3a711ac0343bd32fb196a64e859b.jpg"
       },
       "blocking": false,
@@ -142,7 +141,7 @@
         "handle": "bright-builds-llc",
         "enrichmentStatus": "skipped",
         "enrichmentReason": "enrichment_disabled",
-        "enrichedAt": "2026-11-29T16:02:26.531Z",
+        "enrichedAt": "2026-11-30T20:00:52.732Z",
         "profileDescription": "Chicago software engineering, open-source work, and business updates from Bright Builds LLC.",
         "profileImage": "https://scontent-ord5-3.xx.fbcdn.net/v/t39.30808-1/643894562_122103916773268128_8808752703618343559_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=107&ccb=1-7&_nc_sid=f907e8&_nc_ohc=loMHlyUSihUQ7kNvwEm9TfM&_nc_oc=Adn_L2k7TaOiRKCU65IsZcDColJR147_JDjDtLAu7BeFgTqd_3_ntE5oclTDS6Y0WCw&_nc_zt=24&_nc_ht=scontent-ord5-3.xx&_nc_gid=2UrEZISz6Y915Sw2y_Kbhw&_nc_ss=8&oh=00_AfxuxRMPjlmAwf2iCW3AYCvMShgZ5YsyrHMy81JEjkfiSg&oe=69BC7C54"
       },
@@ -166,7 +165,7 @@
         "sourceLabel": "facebook.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "authenticated_cache",
-        "enrichedAt": "2026-11-29T16:02:26.531Z",
+        "enrichedAt": "2026-11-30T20:00:52.732Z",
         "profileImage": "cache/rich-authenticated/907f849213ad603ab737606ac6a5ced5e58b0e4e969ff9a67517d47c0e9e1230.jpg"
       },
       "blocking": false,
@@ -182,7 +181,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 197.23842999999988,
+      "durationMs": 422.30468999999994,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -196,7 +195,7 @@
         "sourceLabel": "app.cluborange.org",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-11-29T16:02:26.531Z",
+        "enrichedAt": "2026-11-30T20:00:52.732Z",
         "profileImage": "https://orange-pill-app-dev.s3.amazonaws.com/avatars/d0dbae3d-66bf-4811-99a6-60280b79b175"
       },
       "blocking": false,
@@ -208,10 +207,10 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 214.71254099999987,
+      "durationMs": 392.40722300000016,
       "statusCode": 200,
-      "message": "Preview metadata fetched successfully.",
-      "remediation": "No action required.",
+      "message": "Preview metadata fetched successfully. Stable public-cache persistence was skipped for this run, so generated output uses the freshly fetched metadata while the tracked cache manifest stays unchanged.",
+      "remediation": "Run `bun run enrich:rich:strict:write-cache` to persist the updated public cache entry.",
       "metadata": {
         "title": "Join Club Orange — Connect with 20K+ Bitcoiners",
         "description": "Join 20K+ Bitcoiners in 71 countries. Every membership is 50% off until Monday, Nov 30. Find local meetups, events and merchants.",
@@ -221,7 +220,7 @@
         "sourceLabel": "signup.cluborange.org",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-11-29T16:02:26.531Z"
+        "enrichedAt": "2026-11-30T20:00:52.732Z"
       },
       "blocking": false,
       "referral": {
@@ -266,8 +265,8 @@
       "status": "partial",
       "reason": "public_cache",
       "attempts": 2,
-      "durationMs": 398.78678800000034,
-      "statusCode": 200,
+      "durationMs": 497.66699399999925,
+      "statusCode": 429,
       "message": "Public metadata fetch failed; using stale committed public cache metadata.",
       "remediation": "Transient fetch failure. Re-run `bun run enrich:rich:strict` later for fresh generated output for 'instagram', then use `bun run enrich:rich:strict:write-cache` if you want to persist the recovered public cache entry.",
       "metadata": {
@@ -300,7 +299,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 350.7897670000002,
+      "durationMs": 303.1213909999997,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -314,10 +313,10 @@
         "sourceLabel": "youtube.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-11-29T16:02:26.531Z",
+        "enrichedAt": "2026-11-30T20:00:52.732Z",
         "profileImage": "https://yt3.googleusercontent.com/I94Dzwhg2Hm5nSo1Kmdf2C0DHKqSMOmPyW4WKPZKsPrdTozJ4VGFYT8a_RWx4qaeUrvLTUGXxg=s900-c-k-c0x00ffffff-no-rj",
-        "subscribersCount": 29,
-        "subscribersCountRaw": "29 subscribers"
+        "subscribersCount": 30,
+        "subscribersCountRaw": "30 subscribers"
       },
       "blocking": false,
       "supportedProfilePlatform": "youtube"
@@ -328,7 +327,7 @@
       "status": "partial",
       "reason": "public_cache",
       "attempts": 2,
-      "durationMs": 309.456827,
+      "durationMs": 463.99506199999996,
       "statusCode": 403,
       "message": "Public metadata fetch failed; using stale committed public cache metadata.",
       "remediation": "Transient fetch failure. Re-run `bun run enrich:rich:strict` later for fresh generated output for 'rumble', then use `bun run enrich:rich:strict:write-cache` if you want to persist the recovered public cache entry.",
@@ -388,7 +387,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 157.00641599999972,
+      "durationMs": 231.97095799999988,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully.",
       "remediation": "No action required.",
@@ -401,7 +400,7 @@
         "sourceLabel": "open.spotify.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-11-29T16:02:26.531Z"
+        "enrichedAt": "2026-11-30T20:00:52.732Z"
       },
       "blocking": false
     },
@@ -411,7 +410,7 @@
       "status": "fetched",
       "reason": "metadata_complete",
       "attempts": 2,
-      "durationMs": 36.69496900000013,
+      "durationMs": 85.02302099999997,
       "statusCode": 200,
       "message": "Preview metadata fetched successfully. Stable public-cache persistence was skipped for this run, so generated output uses the freshly fetched metadata while the tracked cache manifest stays unchanged.",
       "remediation": "Run `bun run enrich:rich:strict:write-cache` to persist the updated public cache entry.",
@@ -425,7 +424,7 @@
         "sourceLabel": "peter.ryszkiewicz.us",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-11-29T16:02:26.531Z",
+        "enrichedAt": "2026-11-30T20:00:52.732Z",
         "profileImage": "https://substackcdn.com/image/fetch/$s_!FIuC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45fa5d36-9a9d-489d-9d0b-63ed77ec6f3a_1365x1365.jpeg"
       },
       "blocking": false,
@@ -440,7 +439,7 @@
       "status": "partial",
       "reason": "metadata_partial",
       "attempts": 2,
-      "durationMs": 820.4750099999997,
+      "durationMs": 981.1451259999994,
       "statusCode": 200,
       "message": "Partial preview metadata found; missing fields will use fallback values.",
       "remediation": "Fill missing preview fields via link.metadata or improve target-site SEO metadata completeness.",
@@ -449,7 +448,7 @@
         "sourceLabel": "lemonade.com",
         "enrichmentStatus": "partial",
         "enrichmentReason": "metadata_partial",
-        "enrichedAt": "2026-11-29T16:02:26.531Z"
+        "enrichedAt": "2026-11-30T20:00:52.732Z"
       },
       "blocking": false,
       "referral": {

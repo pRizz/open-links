@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:02:26.531Z",
+  "generatedAt": "2026-11-30T20:00:52.732Z",
   "links": {
     "primal": {
       "metadata": {
@@ -48,26 +48,25 @@
         "sourceLabel": "x.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "public_cache",
-        "enrichedAt": "2026-11-29T15:56:49.883Z",
+        "enrichedAt": "2026-11-30T19:50:51.788Z",
         "profileDescription": "We the people demand justice for the victims. Otherwise, our politicians no longer represent us. Therefore, no taxation without representation.",
         "profileImage": "https://unavatar.io/x/pryszkie",
         "followersCount": 1357,
         "followersCountRaw": "1,357 Followers",
-        "followingCount": 853,
-        "followingCountRaw": "853 Following"
+        "followingCount": 855,
+        "followingCountRaw": "855 Following"
       }
     },
     "linkedin": {
       "metadata": {
         "title": "Peter Ryszkiewicz | LinkedIn",
-        "description": "Talented software engineer, excited to work on new and challenging problems. · Experience: Venmo · Education: Illinois Institute of Technology · Location: Chicago · 215 connections on LinkedIn. View Peter Ryszkiewicz’s profile on LinkedIn, a professional community of 1 billion members.",
+        "description": "Software Engineer",
         "image": "cache/rich-authenticated/5bcebfa287d18d2319b5ccd869ee8eee18ae3a711ac0343bd32fb196a64e859b.jpg",
         "handle": "peter-ryszkiewicz",
         "sourceLabel": "linkedin.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "authenticated_cache",
-        "enrichedAt": "2026-11-29T15:56:26.432Z",
-        "profileDescription": "Software Engineer",
+        "enrichedAt": "2026-11-30T20:00:52.732Z",
         "profileImage": "cache/rich-authenticated/5bcebfa287d18d2319b5ccd869ee8eee18ae3a711ac0343bd32fb196a64e859b.jpg"
       }
     },
@@ -186,10 +185,10 @@
         "sourceLabel": "youtube.com",
         "enrichmentStatus": "fetched",
         "enrichmentReason": "metadata_complete",
-        "enrichedAt": "2026-11-25T17:42:25.236Z",
+        "enrichedAt": "2026-11-30T19:50:28.164Z",
         "profileImage": "https://yt3.googleusercontent.com/I94Dzwhg2Hm5nSo1Kmdf2C0DHKqSMOmPyW4WKPZKsPrdTozJ4VGFYT8a_RWx4qaeUrvLTUGXxg=s900-c-k-c0x00ffffff-no-rj",
-        "subscribersCount": 29,
-        "subscribersCountRaw": "29 subscribers"
+        "subscribersCount": 30,
+        "subscribersCountRaw": "30 subscribers"
       }
     },
     "rumble": {
